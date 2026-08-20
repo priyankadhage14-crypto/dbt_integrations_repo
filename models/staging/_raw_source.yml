@@ -1,0 +1,16 @@
+# models/staging/_raw__sources.yml
+
+version: 2
+
+sources:
+
+  - name: stg_raw
+
+    database: RAW
+
+    schema: PUBLIC
+
+    tables:
+
+      - name: raw_orders
+      - name: raw_customer
